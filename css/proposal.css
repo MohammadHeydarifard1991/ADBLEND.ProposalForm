@@ -1,0 +1,268 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+* {
+    font-family: 'Vazirmatn', Tahoma, sans-serif !important;
+}
+
+.proposal-bg {
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+    background: #0a0f1e;
+}
+
+    .proposal-bg::before,
+    .proposal-bg::after {
+        content: '';
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(90px);
+        opacity: 0.35;
+        z-index: 0;
+        animation: floatGlow 12s ease-in-out infinite;
+    }
+
+    .proposal-bg::before {
+        width: 420px;
+        height: 420px;
+        background: #0284c7;
+        top: -100px;
+        right: -100px;
+    }
+
+    .proposal-bg::after {
+        width: 380px;
+        height: 380px;
+        background: #14b8a6;
+        bottom: -80px;
+        left: -80px;
+        animation-delay: -6s;
+    }
+
+@keyframes floatGlow {
+    0%, 100% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    50% {
+        transform: translate(30px, -30px) scale(1.1);
+    }
+}
+
+.glass-card {
+    position: relative;
+    z-index: 1;
+    background: rgba(23, 32, 53, 0.6) !important;
+    backdrop-filter: blur(24px) saturate(160%);
+    -webkit-backdrop-filter: blur(24px) saturate(160%);
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    border-radius: 20px !important;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.gradient-text {
+    background: linear-gradient(135deg, #38bdf8, #2dd4bf 60%, #5eead4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 800 !important;
+    letter-spacing: 0.5px;
+}
+
+.gradient-btn {
+    background: linear-gradient(135deg, #0284c7, #14b8a6) !important;
+    color: #fff !important;
+    border-radius: 12px !important;
+    font-weight: 600 !important;
+    padding: 10px 20px !important;
+    box-shadow: 0 8px 20px -6px rgba(20, 184, 166, 0.5);
+    transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+    .gradient-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 28px -6px rgba(20, 184, 166, 0.65);
+    }
+
+.nav-btn-outline {
+    border-radius: 12px !important;
+    border-color: rgba(148, 163, 184, 0.3) !important;
+    color: #cbd5e1 !important;
+}
+
+.step-title {
+    color: #2dd4bf;
+    font-weight: 700 !important;
+    border-right: 4px solid #2dd4bf;
+    padding-right: 12px;
+    display: flex;
+    align-items: center;
+}
+
+.glass-input .mud-input-outlined {
+    background-color: rgba(10, 15, 30, 0.5);
+    border-radius: 10px;
+}
+
+.glass-input .mud-input-outlined-border {
+    border-color: rgba(148, 163, 184, 0.25) !important;
+}
+
+/*.glass-input .mud-input-outlined-border {
+    border-color: rgba(148, 163, 184, 0.3) !important;
+}
+
+.glass-input .mud-input-outlined:hover .mud-input-outlined-border {
+    border-color: #2dd4bf !important;
+}
+
+.glass-input.mud-input-focused .mud-input-outlined-border {
+    border-color: #2dd4bf !important;
+    border-width: 2px !important;
+}*/
+
+.edition-card, .module-card {
+    background: rgba(10, 15, 30, 0.45);
+    border: 1px solid rgba(148, 163, 184, 0.15);
+    border-radius: 14px !important;
+    cursor: pointer;
+    transition: all 0.25s cubic-bezier(.2,.8,.2,1);
+}
+
+    .edition-card:hover, .module-card:hover {
+        border-color: #2dd4bf;
+        background: rgba(20, 184, 166, 0.07);
+        transform: translateY(-3px);
+        box-shadow: 0 12px 24px -8px rgba(20, 184, 166, 0.25);
+    }
+
+.edition-card-selected, .module-card-selected {
+    border-color: #2dd4bf !important;
+    background: linear-gradient(135deg, rgba(2,132,199,0.12), rgba(20,184,166,0.12)) !important;
+    box-shadow: 0 0 0 1.5px #2dd4bf, 0 12px 24px -8px rgba(20, 184, 166, 0.3);
+}
+
+.edition-icon {
+    color: #2dd4bf;
+    filter: drop-shadow(0 0 8px rgba(45,212,191,0.4));
+}
+
+.module-icon {
+    color: #38bdf8;
+}
+
+.module-dialog-avatar {
+    background: linear-gradient(135deg, #0284c7, #14b8a6) !important;
+    width: 72px !important;
+    height: 72px !important;
+    box-shadow: 0 8px 24px -6px rgba(20, 184, 166, 0.5);
+}
+
+.review-card {
+    background: rgba(10, 15, 30, 0.4);
+    border: 1px solid rgba(148, 163, 184, 0.12);
+    border-radius: 12px !important;
+    border-right: 3px solid #2dd4bf;
+}
+
+.review-label {
+    color: #2dd4bf;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+/* اسکرول‌بار ظریف */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(45,212,191,0.4);
+    border-radius: 10px;
+}
+
+.mud-stepper-actions {
+    display: none !important;
+}
+
+.me-auto {
+    display: none !important;
+}
+
+.mud-input-label .mud-input-required-asterisk,
+.mud-input-label-asterisk {
+    margin-right: 2px;
+    margin-left: 0 !important;
+    order: -1;
+}
+
+.mud-input-outlined-border legend {
+    text-align: right !important;
+    margin-right: 8px;
+    float: right;
+}
+
+.mud-input-required .mud-input-label::after,
+.mud-input-required .mud-input-label-outlined::after,
+.mud-input-required legend::after {
+    content: none !important;
+    display: none !important;
+}
+
+@counter-style persian-digits {
+    system: numeric;
+    symbols: "۰" "۱" "۲" "۳" "۴" "۵" "۶" "۷" "۸" "۹";
+    suffix: "";
+}
+
+.mud-stepper-header {
+    counter-reset: step-counter;
+}
+
+.mud-step-index,
+.mud-stepper-step-index-container {
+    counter-increment: step-counter;
+    font-size: 0 !important; /* عدد انگلیسی پیش‌فرض رو مخفی می‌کنه */
+}
+
+.mud-step-index::before,
+.mud-stepper-step-index-container::before {
+    content: counter(step-counter, persian-digits);
+    font-size: 14px;
+}
+
+.mud-step-label-icon .mud-typography-caption {
+    font-family: "Vazirmatn", sans-serif !important;
+}
+
+.module-title-clamp {
+    line-height: 1.4;
+    margin-bottom: 2px;
+}
+
+.support-toggle-card {
+    background: rgba(20, 184, 166, 0.06);
+    border: 1px solid rgba(45, 212, 191, 0.25);
+    border-radius: 12px !important;
+}
+
+/* رفع مشکل جهت legend در Firefox برای input های tel/email */
+.mud-input-outlined-border legend {
+    text-align: right !important;
+    direction: rtl !important;
+    unicode-bidi: isolate !important;
+}
+
+@-moz-document url-prefix() {
+    .mud-input-outlined-border legend {
+        float: right !important;
+        margin-right: 8px !important;
+        margin-left: 0 !important;
+        text-align: right !important;
+    }
+}
+
+.text-center,
+.text-center * {
+    text-align: center !important;
+}
